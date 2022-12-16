@@ -1,0 +1,63 @@
+
+## Users Table
+
+
+| column name     | type     | details                   |
+|-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
+| first_name      | string   | not null                  |
+| last_name       | string   | not null                  |
+| email           | string   | not null, indexed, unique |
+| session_token   | string   | not null                  |
+| password_digest | string   | not null                  |
+| phone_number    | string   | not null                  |
+| created_at      | datetime | not null                  |
+| updated_at      | datetime | not null                  |
+
+##Restaurants
+
+| column name | type     | details                        |
+|-------------|----------|--------------------------------|
+| id          | bigint   | not null, primary key          |
+| name        | string   | not null                       |
+| address     | string   | not null, index, unique        |
+| description | text     | not null                       |
+| menu_id     | bigint   | not null, indexed, foreign_key |
+| rating      | float    |                                |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+
+##Menu
+
+| column name   | type     | details                                |
+|---------------|----------|----------------------------------------|
+| id            | bigint   | not null, primary key                  |
+| restaurant_id | bigint   | not null, indexed, unique, foreign key |
+| menu_items_id | bigint   | not null, unique, foreign_key          |
+| created_at    | datetime | not null                               |
+| updated_at    | datetime | not_null                               |
+
+
+##Menu Options
+
+| column name | type     | details                      |
+|-------------|----------|------------------------------|
+| id          | bigint   | not null, primary key        |
+| dish_name   | string   | not null                     |
+| menu_id     | bigint   | not null, index, foreign key |
+| dish_price  | float    | not null                     |
+| created_at  | datetime | not null                     |
+| updated_at  | datetime | not null                     |
+
+
+## Reviews
+
+| column name   | type     | details                        |
+|---------------|----------|--------------------------------|
+| id            | bigint   | not null, primary key          |
+| user_id       | bigint   | not null, index, foreign key   |
+| restaurant_id | bigint   | not null, indexed, foreign key |
+| rating        | float    | not null                       |
+| created_at    | datetime | not null                       |
+| updated_at    | datetime | not null                       |
