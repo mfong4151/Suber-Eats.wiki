@@ -14,7 +14,7 @@
 | created_at      | datetime | not null                  |
 | updated_at      | datetime | not null                  |
 
-##Restaurants
+## Restaurants
 
 | column name | type     | details                        |
 |-------------|----------|--------------------------------|
@@ -28,7 +28,7 @@
 | updated_at  | datetime | not null                       |
 
 
-##Menu
+## Menu
 
 | column name   | type     | details                                |
 |---------------|----------|----------------------------------------|
@@ -39,7 +39,7 @@
 | updated_at    | datetime | not_null                               |
 
 
-##Menu Options
+## Menu Options
 
 | column name | type     | details                      |
 |-------------|----------|------------------------------|
