@@ -44,9 +44,9 @@
 | column name | type     | details                      |
 |-------------|----------|------------------------------|
 | id          | bigint   | not null, primary key        |
-| dish_name   | string   | not null                     |
+| item_name   | string   | not null                     |
 | menu_id     | bigint   | not null, index, foreign key |
-| dish_price  | float    | not null                     |
+| item_price  | float    | not null                     |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
@@ -59,5 +59,6 @@
 | user_id       | bigint   | not null, index, foreign key   |
 | restaurant_id | bigint   | not null, indexed, foreign key |
 | rating        | float    | not null                       |
+| review        | text     | not null                       |
 | created_at    | datetime | not null                       |
 | updated_at    | datetime | not null                       |
