@@ -39,7 +39,7 @@
 | updated_at    | datetime | not_null                               |
 
 
-## Menu Options
+## Menu Items
 
 | column name | type     | details                      |
 |-------------|----------|------------------------------|
