@@ -67,6 +67,7 @@
 | id          | bigint   | not null, primary key        |
 | item_id     | string   | not null, index, foreign key |
 | user_id     | bigint   | not null, index, foreign key |
+| quantity.   | integer. | not null                     |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
