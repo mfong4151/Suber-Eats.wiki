@@ -54,7 +54,7 @@
 | column name | type     | details                      |
 |-------------|----------|------------------------------|
 | id          | bigint   | not null, primary key        |
-| item_id     | string   | not null, index, foreign key |
+| resturant-id| string   | not null, index, foreign key |
 | user_id     | bigint   | not null, index, foreign key |
 | transact_sum| float    | not null                     |
 | created_at  | datetime | not null                     |
