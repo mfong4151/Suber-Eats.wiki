@@ -21,7 +21,6 @@
 
 * reviews
 
-*      GET /api/reviews - See all your reviews
 *      GET /api/reviews/:id see a particular ID
 *      POST /api/reviews - creates a review
 *      PUT /api/reviews/:id - updates the review
