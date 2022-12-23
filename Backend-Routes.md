@@ -7,6 +7,7 @@
 * session
 
 *     POST /api/session - login
+*     GET /api/session - Check session
 *     DELETE /api/session - logout
 
 * restaurants
