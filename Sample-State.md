@@ -32,7 +32,8 @@
                 description: "",
                 rating: 4.5,
                 pricingRating: 1,
-                hours: "10:00AM - 8:00 PM"
+                hours: "10:00AM - 8:00 PM",
+                menuItems: [1, 2]
             }
         },
         menus: {
@@ -67,19 +68,12 @@
             1: {
                 id: 1,
                 userId: 1,
-                total: 4.45
+                item_id: 1
+                transact_sum: 4.45
             }
         },
-        transactionItems: {
-            1: {
-                id: 1,
-                transactionId: 1,
-                menuItemId: 2,
-                quantity: 1,
-                itemPrice: 4.45,
-                total: 4.45
-            }
-        },
+        
+   
         reviews: {
             1: {
                 id: 1,
@@ -90,13 +84,8 @@
             }
         }
     },
-    ui: {
-       loading: true/false,
-       modal: true/false
-    },
-    errors: {
-       login: ["Incorrect username/password combination"],
-    },
+    
+
     session: { currentUserId: 1 }
 } 
 ```
