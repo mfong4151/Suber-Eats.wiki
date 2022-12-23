@@ -1,9 +1,6 @@
     `/`
         * `home page`
-    `/login`
-        * `LoginForm`
-    `/signup`
-        * `SignupForm`
+  
     `/main`
         * `DeliveryContainer`
 
