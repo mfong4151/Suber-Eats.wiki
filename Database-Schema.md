@@ -1,7 +1,6 @@
 
 ## Users Table
 
-
 | column name     | type     | details                   |
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
@@ -47,6 +46,27 @@
 | item_name   | string   | not null                     |
 | menu_id     | bigint   | not null, index, foreign key |
 | item_price  | float    | not null                     |
+| created_at  | datetime | not null                     |
+| updated_at  | datetime | not null                     |
+
+## Transactions
+
+| column name | type     | details                      |
+|-------------|----------|------------------------------|
+| id          | bigint   | not null, primary key        |
+| item_id     | string   | not null, index, foreign key |
+| user_id     | bigint   | not null, index, foreign key |
+| transact_sum| float    | not null                     |
+| created_at  | datetime | not null                     |
+| updated_at  | datetime | not null                     |
+
+## Cart Items
+
+| column name | type     | details                      |
+|-------------|----------|------------------------------|
+| id          | bigint   | not null, primary key        |
+| item_id     | string   | not null, index, foreign key |
+| user_id     | bigint   | not null, index, foreign key |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
