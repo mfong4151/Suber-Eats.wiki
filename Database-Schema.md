@@ -19,10 +19,10 @@
 |-------------|----------|--------------------------------|
 | id          | bigint   | not null, primary key          |
 | name        | string   | not null                       |
-| address     | string   | not null, index, unique        |
+| address     | string   | not null, unique        |
 | description | text     | not null                       |
-| menu_id     | bigint   | not null, indexed, foreign_key |
 | rating      | float    |                                |
+|  image      | string   |                                |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
@@ -46,6 +46,7 @@
 | item_name   | string   | not null                     |
 | menu_id     | bigint   | not null, index, foreign key |
 | item_price  | float    | not null                     |
+| item_image  | string   |                              |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
