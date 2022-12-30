@@ -32,8 +32,8 @@
 | column name   | type     | details                                |
 |---------------|----------|----------------------------------------|
 | id            | bigint   | not null, primary key                  |
-| restaurant_id | bigint   | not null, indexed, unique, foreign key |
-| menu_items_id | bigint   | not null, unique, foreign_key          |
+| restaurant_id | bigint   | not null, indexed, foreign key |
+| menu_items_id | bigint   | not null, foreign_key          |
 | created_at    | datetime | not null                               |
 | updated_at    | datetime | not_null                               |
 
