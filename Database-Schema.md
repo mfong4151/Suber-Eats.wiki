@@ -19,10 +19,12 @@
 |-------------|----------|--------------------------------|
 | id          | bigint   | not null, primary key          |
 | name        | string   | not null                       |
-| address     | string   | not null, unique        |
-| description | text     | not null                       |
+| address     | string   | not null, unique               |
+| state_code  | string   | not null,                      |
+| city        | string   | not null,                      |
+| longitude   | float    | null, false                    |
+| latitude    | float    | null, false                    |
 | rating      | float    |                                |
-|  image      | string   |                                |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
@@ -32,8 +34,7 @@
 | column name   | type     | details                                |
 |---------------|----------|----------------------------------------|
 | id            | bigint   | not null, primary key                  |
-| restaurant_id | bigint   | not null, indexed, foreign key |
-| menu_items_id | bigint   | not null, foreign_key          |
+| restaurant_id | bigint   | not null, indexed, foreign key         |=
 | created_at    | datetime | not null                               |
 | updated_at    | datetime | not_null                               |
 
@@ -46,29 +47,28 @@
 | item_name   | string   | not null                     |
 | menu_id     | bigint   | not null, index, foreign key |
 | item_price  | float    | not null                     |
-| item_image  | string   |                              |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
 ## Transactions
 
-| column name | type     | details                      |
-|-------------|----------|------------------------------|
-| id          | bigint   | not null, primary key        |
-| resturant-id| bigint   | not null, index, foreign key |
-| user_id     | bigint   | not null, index, foreign key |
-| transact_sum| float    | not null                     |
-| created_at  | datetime | not null                     |
-| updated_at  | datetime | not null                     |
+| column name     | type     | details                      |
+|-----------------|----------|------------------------------|
+| id              | bigint   | not null, primary key        |
+| restaurant_id   | bigint   | not null, index, foreign key |
+| user_id         | bigint   | not null, index, foreign key |
+| transaction_sum | float    | not null                     |
+| created_at      | datetime | not null                     |
+| updated_at      | datetime | not null                     |
 
 ## Cart Items
 
 | column name | type     | details                      |
 |-------------|----------|------------------------------|
 | id          | bigint   | not null, primary key        |
-| item_id     | string   | not null, index, foreign key |
+| menu_item_id| bigint   | not null, index, foreign key |
 | user_id     | bigint   | not null, index, foreign key |
-| quantity.   | integer. | not null                     |
+| quantity    | integer  | not null                     |
 | created_at  | datetime | not null                     |
 | updated_at  | datetime | not null                     |
 
