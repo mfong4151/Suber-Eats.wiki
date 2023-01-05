@@ -2,7 +2,6 @@
 
 *     GET /api/users/:id - Returns user's self entered information
 *     POST /api/users - Creates an account
-*      PATCH /api/users/:id - update user's info, specifically address.
 
 * session
 
