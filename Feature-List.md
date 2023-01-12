@@ -12,7 +12,7 @@
     + View (read) your current order
     + Edit (update) your order
     + Cancel (destroy) your order
-### 4. Rate restaurants that you’ve ordered from - full CRUD feature (1/5/2023, 2 days)
+### 4. Review restaurants that you’ve ordered from - full CRUD feature (1/5/2023, 2 days)
     + Create a new review
     + View (read) your review
     + Edit (update) your review
