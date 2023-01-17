@@ -5,7 +5,7 @@
 [Suber Eats Live, link goes in parenthesis]()
 
 * [Feature list](Feature-list)
-* Schema
-* Sample State
-* Frontend Routes
-* Backend routes
+* [Schema](Schema)
+* [Sample State](Sample State)
+* [Frontend Routes](Frontend Routes)
+* [Backend routes](Backend Routes)
