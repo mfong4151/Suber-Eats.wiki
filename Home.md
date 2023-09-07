@@ -2,7 +2,7 @@
 
 # Suber Eats Design Documents
 
-[Suber Eats Live, link goes in parenthesis]()
+[Suber Eats Live](https://suber-eats.onrender.com/)
 
 * [Feature list](Feature-list)
 * [Schema](Schema)
